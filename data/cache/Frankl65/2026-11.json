@@ -1,0 +1,35 @@
+[
+  {
+    "url": "https://www.chess.com/game/daily/1053782988",
+    "pgn": "[Event \"Let's Play!\"]\n[Site \"Chess.com\"]\n[Date \"2026.10.30\"]\n[Round \"-\"]\n[White \"Frankl65\"]\n[Black \"christt105\"]\n[Result \"0-1\"]\n[CurrentPosition \"2kr4/1qp4p/8/4p3/2P5/BP4P1/P6P/R5K1 b - - 0 31\"]\n[Timezone \"UTC\"]\n[ECO \"C55\"]\n[ECOUrl \"https://www.chess.com/openings/Italian-Game-Two-Knights-Modern-Bishops-Opening-4...d5-5.exd5-Nxd5-6.O-O\"]\n[UTCDate \"2026.10.30\"]\n[UTCTime \"21:14:47\"]\n[WhiteElo \"895\"]\n[BlackElo \"883\"]\n[TimeControl \"1/259200\"]\n[Termination \"christt105 won by resignation\"]\n[StartTime \"21:14:47\"]\n[EndDate \"2026.11.13\"]\n[EndTime \"18:32:16\"]\n[Link \"https://www.chess.com/game/daily/1053782988\"]\n\n1. e4 {[%clk 0:00:00.6]} 1... e5 {[%clk 2:24:34.4]} 2. Nf3 {[%clk 0:00:00]} 2... Nc6 {[%clk 0:00:02.3]} 3. Bc4 {[%clk 0:00:00]} 3... Nf6 {[%clk 0:00:01.2]} 4. d3 {[%clk 1:05:39]} 4... d5 {[%clk 0:06:55.7]} 5. exd5 {[%clk 2:13:14.6]} 5... Nxd5 {[%clk 1:18:00.8]} 6. O-O {[%clk 0:00:00]} 6... Bc5 {[%clk 0:00:03.3]} 7. Bg5 {[%clk 1:30:56.8]} 7... f6 {[%clk 0:21:54.9]} 8. Bh4 {[%clk 0:00:39.9]} 8... g5 {[%clk 0:41:43.1]} 9. Bg3 {[%clk 0:00:00]} 9... g4 {[%clk 0:00:02.4]} 10. Bxd5 {[%clk 0:00:53.5]} 10... Qxd5 {[%clk 0:03:43.9]} 11. Nc3 {[%clk 0:00:00.1]} 11... Qf7 {[%clk 0:00:04.6]} 12. Nd2 {[%clk 0:59:17.3]} 12... b6 {[%clk 0:08:06.4]} 13. Nce4 {[%clk 0:33:03.2]} 13... Ba6 {[%clk 0:01:06.1]} 14. Nxc5 {[%clk 0:00:39.1]} 14... bxc5 {[%clk 0:00:15.8]} 15. Qxg4 {[%clk 0:00:00]} 15... Nd4 {[%clk 0:00:03.4]} 16. Qd1 {[%clk 0:00:34.2]} 16... O-O-O {[%clk 0:04:28.3]} 17. f4 {[%clk 0:04:29.1]} 17... Qd5 {[%clk 0:04:18.1]} 18. c4 {[%clk 0:31:03.4]} 18... Qd6 {[%clk 0:41:41.8]} 19. Ne4 {[%clk 0:30:42.8]} 19... Qe7 {[%clk 0:45:33.5]} 20. Qa4 {[%clk 2:08:10.6]} 20... Bb7 {[%clk 0:07:00.9]} 21. Qxa7 {[%clk 0:17:51.2]} 21... Ne6 {[%clk 0:06:14.9]} 22. fxe5 {[%clk 0:01:22.8]} 22... fxe5 {[%clk 0:02:24.4]} 23. Bf2 {[%clk 1:47:49.3]} 23... Rhg8 {[%clk 0:01:12.1]} 24. g3 {[%clk 5:15:45.6]} 24... Rxd3 {[%clk 0:04:33.4]} 25. Nxc5 {[%clk 0:00:58.5]} 25... Nxc5 {[%clk 0:04:43.6]} 26. Bxc5 {[%clk 1:10:06.8]} 26... Qd7 {[%clk 0:15:48.7]} 27. Ba3 {[%clk 0:15:19.9]} 27... Qc6 {[%clk 0:16:07.4]} 28. Rf8+ {[%clk 2:04:20.9]} 28... Rd8 {[%clk 0:36:50]} 29. Rxd8+ {[%clk 2:31:03]} 29... Rxd8 {[%clk 0:00:51.6]} 30. Qxb7+ {[%clk 0:00:54.1]} 30... Qxb7 {[%clk 0:01:12.2]} 31. b3 {[%clk 2:01:08.2]} 0-1\n",
+    "time_control": "1/259200",
+    "end_time": 1794594736,
+    "rated": true,
+    "accuracies": {
+      "white": 49.25,
+      "black": 61.09
+    },
+    "tcn": "mC0Kgv5QfA!TltZJCJTJeh9IcM1TMF2MFwMEAJ7JbsJ1vlXPsC6OCIPIdEQBEd84nD1JkAJRlCR0dyOXyWBSDKTKwn?!ow7tCISInI0ZIqZQf9t797!7WXQXjr",
+    "uuid": "efc56abc-d4a6-11f1-8fbb-45cb0601000b",
+    "initial_setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "fen": "2kr4/1qp4p/8/4p3/2P5/BP4P1/P6P/R5K1 b - - 0 31",
+    "start_time": 1793394887,
+    "time_class": "daily",
+    "rules": "chess",
+    "white": {
+      "rating": 895,
+      "result": "resigned",
+      "@id": "https://api.chess.com/pub/player/frankl65",
+      "username": "Frankl65",
+      "uuid": "02332f48-54da-11eb-94ca-634e9cc82eb1"
+    },
+    "black": {
+      "rating": 883,
+      "result": "win",
+      "@id": "https://api.chess.com/pub/player/christt105",
+      "username": "christt105",
+      "uuid": "8ec92f12-9ff8-11ea-a6d0-4da5683c63b6"
+    },
+    "eco": "https://www.chess.com/openings/Italian-Game-Two-Knights-Modern-Bishops-Opening-4...d5-5.exd5-Nxd5-6.O-O"
+  }
+]
